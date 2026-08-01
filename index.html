@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Cradle Robotics Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="css/responsive.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>CRADLE</h2>
+
+<p>Robotics</p>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</li>
+
+<li>
+<i class="fa-solid fa-robot"></i>
+Robots
+</li>
+
+<li>
+<i class="fa-solid fa-map-location-dot"></i>
+Live Map
+</li>
+
+<li>
+<i class="fa-solid fa-bullhorn"></i>
+Campaigns
+</li>
+
+<li>
+<i class="fa-solid fa-chart-line"></i>
+Analytics
+</li>
+
+<li>
+<i class="fa-solid fa-bell"></i>
+Notifications
+</li>
+
+<li>
+<i class="fa-solid fa-gear"></i>
+Settings
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header>
+
+<h1>
+
+Good Evening, Client 👋
+
+</h1>
+
+<p>
+
+Advertising Robot Dashboard
+
+</p>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h3>Robots Online</h3>
+
+<h1 id="robotsOnline">
+
+12
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Charging</h3>
+
+<h1>
+
+2
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Campaigns</h3>
+
+<h1>
+
+14
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Alerts</h3>
+
+<h1>
+
+1
+
+</h1>
+
+</div>
+
+</section>
+
+<section class="robot-section">
+
+<h2>
+
+Robot Status
+
+</h2>
+
+<div id="robotContainer">
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/api.js"></script>
+
+<script src="js/js/dashboard.js"></script>
+
+</body>
+
+</html>
